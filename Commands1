@@ -1,0 +1,11 @@
+For Linux Systems:
+lsb_release -i -r 
+or
+For RHEL, you should use:
+cat /etc/redhat-release
+Red Hat Enterprise Linux Server release 6.5 (Santiago)
+Or
+For Other OS like Debian & Ubuntu use:
+cat /etc/issue
+Red Hat Enterprise Linux Server release 6.4 (Santiago)
+Kernel \r on an \m
