@@ -9,3 +9,12 @@ For Other OS like Debian & Ubuntu use:
 cat /etc/issue
 Red Hat Enterprise Linux Server release 6.4 (Santiago)
 Kernel \r on an \m
+
+Check for Out-of-Memory (OOM) errors
+sudo dmesg | grep -i "out of memory"
+Alternatively:
+sudo journalctl -k | grep -i "oom"
+
+
+
+
