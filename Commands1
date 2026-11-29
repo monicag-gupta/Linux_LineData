@@ -30,3 +30,8 @@ Filter by time: journalctl --since "1 hour ago" or journalctl --since "2026-11-2
 
 
 
+mtr -rw -c 10 example.com
+
+
+
+
