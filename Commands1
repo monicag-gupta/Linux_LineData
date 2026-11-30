@@ -148,6 +148,55 @@ type pwd
 
 
 
+Common Environment Variables:
+PATH
+This variable contains a list of directories in which our system looks for files. It separates directories by a (:) colon.
+USER
+This variable holds the username.
+HOME
+This variable holds the default path to the user's home directory.
+EDITOR
+This variable contains the path to the specified editor.
+UID
+This variable contains the path to the user's unique id.
+TERM
+This variable contains the path to the default terminal emulator.
+SHELL
+This variable contains the path to the default shell that is being used by the user.
+ENV
+This variable displays all the environment variable.
+
+
+
+
+
+
+Use the export command to set a new environment variable.
+To create a new variable, use the export command followed by a variable name and its value.
+Syntax:
+export NAME=VALUE  
+To create a new variable say new_variable, execute the command as follows:
+export new_variable=10  
+The echo command is used to display the variable. To display the value of the variable, use the $ symbol before the variable name:
+echo $new_variable 
+To set Java Environment Variable, execute the command as follows:
+export PATH=$PATH:/home/jdk1.8/bin/  
+Removing an Environment Variable
+By removing an environment variable we can remove all existing component of particular variable.
+To remove an environment variable, execute the unset command followed by variable name:
+unset variable name  
+
+
+
+
+Using bash_profile to Set your PATH
+
+
+
+
+
+
+
 
 
 
