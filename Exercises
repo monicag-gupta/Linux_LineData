@@ -2,3 +2,15 @@ Exercise1
 
 Every 5 sec, we need to get the date and who cmd executed
 Every 10 sec we need to know who all are currently logged in, who all left within these 10 sec, who all newly logged in in these 10 sec
+
+
+
+Step1: run this shell code in background
+step2: Inside shell file:
+who > filewho
+sleep 5
+who 
+date
+sleep 5
+who
+who | comm filewho 
