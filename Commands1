@@ -137,6 +137,17 @@ clear
 
 
 
+Linux 'which' command locates the path of a command.
+which <command1> <command2> <command3>....  
+which ls pwd rmdir mkdir cp cd file man 
+Linux 'type' command tell us whether a command given to the shell is a built-in or external command.
+type <command>  
+type pwd 
+
+
+
+
+
 
 
 
