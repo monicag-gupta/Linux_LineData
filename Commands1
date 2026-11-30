@@ -107,3 +107,19 @@ command | grep <searchWord>
 
 
 
+
+The find command is used to find a particular file within a directory. It also supports various options to find a file such as by name, by type, by date, and more.
+The following symbols are used after the find command:
+(.) : For current directory name
+(/) : For root
+Eg:
+find . -name "*.pdf" 
+The locate command is used to search a file by file name. It is quite similar to find command; the difference is that it is a background process. It searches the file in the database, whereas the find command searches in the file system. It is faster than the find command. To find the file with the locates command, keep your database updated.
+locate <file name> 
+
+
+
+
+
+
+
