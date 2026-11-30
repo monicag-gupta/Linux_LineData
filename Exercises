@@ -7,7 +7,9 @@ Every 10 sec we need to know who all are currently logged in, who all left withi
 
 Step1: run this shell code in background
 step2: Inside shell file:
+echo "New file made"
 who > filewho
+echo"sleeping for 5 sec"
 sleep 5
 who 
 date
