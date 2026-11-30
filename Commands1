@@ -17,6 +17,10 @@ The date command is used to display date, time, time zone, and more.
 date
 The cal command is used to display the current month's calendar with the current date highlighted.
 cal
+
+sudo apt install ncal
+
+
 Current year: python3 -m calendar
 Specific month: python3 -m calendar 2026 11
 List current directory
