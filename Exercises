@@ -22,4 +22,7 @@ who | comm filewho
 Exercise2
 
 Provide a command to check how many users currently logged in are from the dev group.
+Sol by Siddhi:
+
+who | grep "dev" | wc -l
 
