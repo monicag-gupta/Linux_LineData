@@ -64,4 +64,15 @@ wc <file name>
 
 
 
+The su command provides administrative access to another user. In other words, it allows access of the Linux shell to another user.
+su <user name> 
+The useradd command is used to add or remove a user on a Linux server.
+useradd  username  
+The passwd command is used to create and change the password for a user.
+passwd <username> 
+
+
+
+
+
 
