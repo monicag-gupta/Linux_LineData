@@ -146,6 +146,11 @@ sudo find /var -type f -size +1G -exec ls -lh {} \;
 
 
 
+Check disks and partitions
+lsblk
+
+
+
 
 
 
