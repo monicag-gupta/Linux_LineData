@@ -45,6 +45,17 @@ If an OOM event is confirmed, investigate memory leaks, application heap configu
 
 
 
+Practical troubleshooting scenario
+
+Problem: A database application cannot write new records because the disk is full.
+df -h
+df -i
+sudo du -h --max-depth=1 /var | sort -hr
+sudo find /var -type f -size +1G
+Check whether deleted files are still being held open by running processes:
+sudo lsof +L1
+Once the root cause is identified, consider archiving old files, configuring log rotation, extending storage or removing unnecessary files after verifying that they are safe to delete.
+Never blindly delete database files or active application logs.
 
 
 
