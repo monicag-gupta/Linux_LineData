@@ -1,0 +1,31 @@
+Practical troubleshooting scenario
+
+Problem: A customer reports that the website is unavailable.
+Execute the following commands:
+systemctl status nginx
+journalctl -u nginx -n 20
+sudo nginx -t
+If the configuration is valid and the service needs to be started:
+sudo systemctl start nginx
+systemctl status nginx
+curl -I http://localhost
+
+
+
+
+
+
+Practical troubleshooting scenario
+
+Problem: An application is responding very slowly.
+uptime
+nproc
+top
+ps aux --sort=-%cpu | head
+Suppose the output indicates that a Python process is consuming 98% CPU. 
+Investigate its workload, application logs and expected behavior before deciding whether to restart or terminate it.
+
+
+
+
+
