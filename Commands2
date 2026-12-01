@@ -14,6 +14,13 @@ TIME : CPU time taken by the process
 CMD : The command that started this process
 
 
+-a : Shows information about all users
+-x : Shows information about processes without terminals
+-u : Shows additional information like -f option
+-e : Displays extended information
+
+
+
 
 Processes states that ps indicate are:
 D Uninterruptible sleep (usually IO)
