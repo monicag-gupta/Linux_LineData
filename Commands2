@@ -221,6 +221,31 @@ host example.com
 
 
 
+Check configured DNS resolvers:
+cat /etc/resolv.conf
+Example:
+nameserver 8.8.8.8
+nameserver 1.1.1.1
+On systems using systemd-resolved:
+resolvectl status
+Check local hostname mappings:
+cat /etc/hosts
+Example:
+127.0.0.1 localhost
+192.168.1.20 monica-VMware-Virtual-Platform
+192.168.1.30 database
+Depending on the system's name resolution configuration, these mappings can allow you to use hostnames instead of IP addresses without querying DNS.
+ping -c 4 monica-VMware-Virtual-Platform
+Check how the operating system resolves a hostname:
+getent hosts monica-VMware-Virtual-Platform
+Unlike dig, getent follows the system's configured name resolution mechanisms.
+
+
+
+
+
+
+
 
 
 
