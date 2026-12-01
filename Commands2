@@ -138,6 +138,13 @@ sudo du -h --max-depth=1 /var | sort -hr
 
 
 
+Find large files
+Find files larger than 1 GB within /var:
+sudo find /var -type f -size +1G
+Find and display file sizes in human-readable format:
+sudo find /var -type f -size +1G -exec ls -lh {} \;
+
+
 
 
 
