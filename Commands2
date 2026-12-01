@@ -215,6 +215,16 @@ dig -x 8.8.8.8
 
 
 
+Check DNS using host
+host example.com
+
+
+
+
+
+
+
+
 
 
 
