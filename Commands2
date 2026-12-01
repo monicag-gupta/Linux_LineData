@@ -107,6 +107,13 @@ ps aux --sort=-%mem | head -n 6
 
 
 
+Check detailed memory information
+cat /proc/meminfo
+
+
+
+
+
 
 
 
