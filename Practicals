@@ -82,4 +82,31 @@ Key takeaway: Linux does not actually release disk space until every program usi
 
 
 
+DNS troubleshooting scenario
+
+Problem: A user can access an external IP address but cannot access a website using its domain name.
+ping -c 4 8.8.8.8
+nslookup example.com
+dig @8.8.8.8 example.com
+cat /etc/resolv.conf
+If IP connectivity works but DNS resolution fails, investigate the configured DNS resolver, DNS connectivity and resolver configuration.
+Common DNS errors:
+Error
+Meaning
+NXDOMAIN
+Domain name does not exist
+SERVFAIL
+DNS server could not complete the query
+REFUSED
+DNS server refused the query
+Connection timed out
+DNS server did not respond
+Temporary failure in name resolution
+System could not resolve the hostname
+
+
+
+
+
+
 
