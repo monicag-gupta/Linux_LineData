@@ -82,6 +82,11 @@ nproc
 
 
 
+Find processes consuming the most CPU
+ps aux --sort=-%cpu | head -n 6
+
+
+
 
 
 
