@@ -177,5 +177,19 @@ nslookup example.com
 
 
 
+The dig command provides more detailed DNS information.
+dig example.com
+
+
+
+
+
+
+
+
+
+
+
+
 
 
