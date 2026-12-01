@@ -4,6 +4,16 @@ ps -f
 ps aux
 ps aux > psfile.txt
 
+UID : User ID that this process belongs to (the person running it)
+PID : Process ID
+PPID : Parent process ID (the ID of the process that started it)
+C : CPU utilization of process
+STIME : Process start time
+TTY : Terminal type associated with the process
+TIME : CPU time taken by the process
+CMD : The command that started this process
+
+
 
 Processes states that ps indicate are:
 D Uninterruptible sleep (usually IO)
