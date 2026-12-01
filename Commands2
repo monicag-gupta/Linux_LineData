@@ -101,6 +101,12 @@ Check total and available memory
 free -h
 
 
+Find processes consuming the most memory
+ps aux --sort=-%mem | head -n 6
+
+
+
+
 
 
 
