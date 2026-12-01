@@ -1,1 +1,6 @@
 uptime 
+ps
+ps -f
+ps aux
+ps aux > psfile.txt
+
