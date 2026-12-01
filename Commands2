@@ -113,6 +113,11 @@ cat /proc/meminfo
 
 
 
+Monitor memory and swapping activities
+vmstat 2 5
+
+
+
 
 
 
