@@ -93,17 +93,6 @@ mpstat -P ALL 2 5
 
 
 
-Check filesystem utilization
-df -h
-
-
-
-
-
-
-
-
-
 Check total and available memory
 free -h
 
@@ -133,6 +122,9 @@ sudo journalctl -k | grep -i "oom"
 
 
 
+
+Check filesystem utilization
+df -h
 
 
 
