@@ -50,3 +50,14 @@ jobs
 
 
 
+
+
+SERVICES
+
+
+systemctl status nginx
+
+
+
+
+
