@@ -169,6 +169,13 @@ iostat: Stands for input/output statistics (part of the sysstat package). It tra
 
 
 
+NETWORKING
+
+
+Check DNS resolution using nslookup
+nslookup example.com
+
+
 
 
 
