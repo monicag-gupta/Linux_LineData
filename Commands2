@@ -76,6 +76,13 @@ journalctl -u nginx --since today
 
 
 
+lscpu
+nproc
+
+
+
+
+
 
 
 
