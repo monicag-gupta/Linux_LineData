@@ -160,6 +160,12 @@ df -i
 Check disk performance
 iostat -xz 2 5
 
+iostat: Stands for input/output statistics (part of the sysstat package). It tracks how heavily your hard drives or SSDs are working.
+-x: Displays extended statistics, revealing critical latency and queue metrics that standard output hides.
+-z: Omits zero-activity devices, hiding idle virtual drives or loop devices so you only see disks actively reading or writing data.
+2 5: Sets the sampling interval to 2 seconds and repeats 5 times, capturing a 10-second live window of disk activity. (Note: Always ignore the very first output block, as it shows averages since the system last booted rather than current live activity).
+
+
 
 
 
