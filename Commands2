@@ -182,6 +182,36 @@ dig example.com
 
 
 
+The value 300 is the TTL (Time To Live), expressed in seconds. It indicates how long the DNS record may be cached.
+Common examples:
+dig example.com +short
+Returns a concise DNS answer.
+dig example.com MX
+Checks mail server records.
+dig example.com NS
+Checks authoritative name servers.
+dig example.com TXT
+Checks TXT records.
+Query a specific DNS server:
+dig @8.8.8.8 example.com
+Perform reverse DNS lookup:
+dig -x 8.8.8.8
+
+
+The value 300 is the TTL (Time To Live), expressed in seconds. It indicates how long the DNS record may be cached.
+Common examples:
+dig example.com +short
+Returns a concise DNS answer.
+dig example.com MX
+Checks mail server records.
+dig example.com NS
+Checks authoritative name servers.
+dig example.com TXT
+Checks TXT records.
+Query a specific DNS server:
+dig @8.8.8.8 example.com
+Perform reverse DNS lookup:
+dig -x 8.8.8.8
 
 
 
