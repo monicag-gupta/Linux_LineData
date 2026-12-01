@@ -61,3 +61,24 @@ systemctl status nginx
 
 
 
+List all running services
+systemctl list-units --type=service --state=running
+Check failed services
+systemctl --failed
+Check service logs
+journalctl -u nginx
+View the last 20 log entries:
+journalctl -u nginx -n 20
+Monitor logs in real time:
+journalctl -u nginx -f
+View today's logs:
+journalctl -u nginx --since today
+
+
+
+
+
+
+
+
+
