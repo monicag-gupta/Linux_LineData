@@ -87,6 +87,11 @@ ps aux --sort=-%cpu | head -n 6
 
 
 
+Monitor individual CPU cores
+mpstat -P ALL 2 5
+
+
+
 
 
 
