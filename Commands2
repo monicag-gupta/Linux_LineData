@@ -117,6 +117,16 @@ Monitor memory and swapping activities
 vmstat 2 5
 
 
+Check for Out-of-Memory (OOM) errors
+sudo dmesg | grep -i "out of memory"
+Alternatively:
+sudo journalctl -k | grep -i "oom"
+
+
+
+
+
+
 
 
 
