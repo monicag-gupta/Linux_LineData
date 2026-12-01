@@ -93,6 +93,13 @@ mpstat -P ALL 2 5
 
 
 
+Check filesystem utilization
+df -h
+
+
+
+
+
 
 
 
