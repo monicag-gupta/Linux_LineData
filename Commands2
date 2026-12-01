@@ -152,6 +152,16 @@ lsblk
 
 
 
+Check disk inode utilization
+df -i
+
+
+
+Check disk performance
+iostat -xz 2 5
+
+
+
 
 
 
