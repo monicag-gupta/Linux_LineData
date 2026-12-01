@@ -58,6 +58,27 @@ Once the root cause is identified, consider archiving old files, configuring log
 Never blindly delete database files or active application logs.
 
 
+df -h
+Checks disk free (df) space in human-readable (-h) units (G, M).
+Look at the Use% column to see if a partition has hit 100%.
+df -i
+Checks inode (-i) usage instead of raw byte size. Every file and folder on a Linux filesystem requires one inode to store its metadata.
+Key takeaway: If IUse% hits 100%, the system cannot create any new files—even a 0-byte file—until you delete millions of small files (like old session files, mail queues, or cache entries).
+sudo du -h --max-depth=1 /var | sort -hr
+du -h --max-depth=1 /var: Calculates the disk usage (du) in human-readable format (-h) for only the immediate subfolders one level deep (--max-depth=1) inside /var.
+| sort -hr: Pipes the list into sort to arrange the folders by human-readable numbers (-h) in reverse/descending order (-r), putting the biggest storage hog at the top.
+sudo find /var -type f -size +1G
+Searches /var recursively for regular files (-type f) larger than 1 gigabyte (-size +1G).
+Unlike the previous du command (which shows folder totals), this immediately gives you the exact path to massive individual files.
+sudo lsof +L1
+lsof: Lists all open files currently in use by running processes.
++L1: Filters for files with a link count less than 1—meaning the file has been deleted from the folder (rm), but a running program still holds it open.
+Key takeaway: Linux does not actually release disk space until every program using that deleted file closes it. If lsof +L1 reveals a massive (deleted) file, restarting the listed process (PID / COMMAND) will immediately free up that locked space.
+
+
+
+
+
 
 
 
