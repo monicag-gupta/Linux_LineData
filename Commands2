@@ -127,6 +127,12 @@ Check filesystem utilization
 df -h
 
 
+Check directory size
+du -sh /var/log
+
+
+Check the size of immediate subdirectories:
+sudo du -h --max-depth=1 /var | sort -hr
 
 
 
