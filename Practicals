@@ -29,3 +29,25 @@ Investigate its workload, application logs and expected behavior before deciding
 
 
 
+Practical troubleshooting scenario
+
+Problem: A Java application crashes frequently.
+Check the following:
+free -h
+ps aux --sort=-%mem | head
+vmstat 2 5
+sudo journalctl -k | grep -i "oom"
+If an OOM event is confirmed, investigate memory leaks, application heap configuration, container memory limits or insufficient system RAM.
+
+
+
+
+
+
+
+
+
+
+
+
+
