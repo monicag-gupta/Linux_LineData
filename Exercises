@@ -63,7 +63,19 @@ Exercise:
 WAP in shell to check if the entered two parameters are eq or not.
 
 
+Sol: (Abhay)
 
+#!/bin/sh
+
+echo "File Name: $0"
+echo "First Parameter : $1"
+echo "Second Parameter : $2"
+if `expr $1 -eq $2`
+then
+echo "equal"
+else
+echo "not equal"
+fi
 
 
 
