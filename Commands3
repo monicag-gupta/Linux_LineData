@@ -186,6 +186,18 @@ curl -v https://example.com
 
 
 
+On Ubuntu or Debian:
+sudo apt update
+sudo apt install openssh-client openssh-server
+On RHEL-based distributions:
+sudo dnf install openssh-clients openssh-server
+The SSH client is required to connect to another machine. The SSH server is required on a machine that accepts incoming SSH connections.
+
+
+
+
+
+
 
 
 
