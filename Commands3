@@ -57,6 +57,23 @@ curl -I https://example.com
 Display detailed connection information
 curl -v https://example.com
 
+Follow website redirects
+curl -L http://example.com
+
+
+
+Download files
+Save with a specified filename:
+  curl -o homepage.html https://example.com
+Save using the remote filename:
+  curl -O https://example.com/file.zip
+
+
+
+
+
+
+
 
 
 
