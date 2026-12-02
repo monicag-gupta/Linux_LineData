@@ -48,6 +48,8 @@ Cloud environments may also require checking security groups, network ACLs and c
 
 curl https://example.com
 
+Check HTTP response headers
+curl -I https://example.com
 
 
 
