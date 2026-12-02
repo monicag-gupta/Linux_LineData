@@ -141,7 +141,12 @@ Check routing information
 
 
 Check which route will be used to reach a specific IP address:
-ip route get 8.8.8.8
+  ip route get 8.8.8.8
+
+
+Check connectivity using ping
+  ping -c 4 8.8.8.8
+
 
 
 
