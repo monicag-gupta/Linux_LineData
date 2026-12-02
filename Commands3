@@ -83,6 +83,16 @@ Example response:
 
 
 
+curl -X POST \
+  https://jsonplaceholder.typicode.com/posts \
+  -H "Content-Type: application/json" \
+  -d '{
+    "title": "Linux Training",
+    "body": "Networking fundamentals",
+    "userId": 1
+  }'
+
+
 
 
 
