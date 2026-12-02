@@ -128,6 +128,35 @@ This exercise demonstrates the relationship between a process, a listening port 
 
 
 
+End-to-end troubleshooting case studies
+
+Case Study 1: Website is not accessible
+Scenario: The Nginx application running on a Linux server cannot be accessed by customers.
+Follow these steps:
+# Check DNS resolution
+dig app.example.com
+
+# Check network connectivity
+ping -c 4 app.example.com
+
+# Check HTTPS port
+nc -zv -w 5 app.example.com 443
+
+# Check application response
+curl -v https://app.example.com
+
+# Connect to the server
+  ssh ubuntu@app.example.com
+After connecting to the server:
+  systemctl status nginx
+  sudo ss -tulnp
+  sudo nginx -t
+  sudo journalctl -u nginx -n 50
+  sudo ufw status
+
+
+
+
 
 
 
