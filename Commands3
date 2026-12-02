@@ -196,6 +196,18 @@ The SSH client is required to connect to another machine. The SSH server is requ
 
 
 
+Check SSH service status
+Ubuntu:
+  systemctl status ssh
+RHEL:
+  systemctl status sshd
+Start and enable SSH on Ubuntu:
+  sudo systemctl enable --now ssh
+On RHEL:
+  sudo systemctl enable --now sshd
+
+
+
 
 
 
