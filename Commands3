@@ -96,6 +96,19 @@ curl -X POST \
 
 
 
+export API_TOKEN=111-aaa-444
+
+
+curl https://api.example.com/users \
+  -H "Authorization: Bearer $API_TOKEN"
+
+curl https://httpbin.org/bearer \
+  -H "Authorization: Bearer $API_TOKEN"
+
+
+
+
+
 
 
 
