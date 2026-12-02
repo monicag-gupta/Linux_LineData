@@ -136,3 +136,20 @@ echo "Hello, $PERSON "
 
 
 
+
+#!/bin/sh
+echo "Enter x:"
+read x
+echo "Enter y:"
+read y
+z=`expr $x + $y`
+echo "Summation of $x + $y = $z"
+
+
+
+
+
+
+
+
+
