@@ -208,6 +208,19 @@ On RHEL:
 
 
 
+Connect to a remote Linux server
+Syntax:
+  ssh username@server_ip
+Example:
+  ssh ubuntu@192.168.1.20
+Sample output:
+  ubuntu@192.168.1.20's password:
+  Welcome to Ubuntu
+  ubuntu@webserver:~$
+
+
+
+
 
 
 
