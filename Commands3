@@ -71,6 +71,19 @@ Save using the remote filename:
 
 
 
+curl https://jsonplaceholder.typicode.com/posts/1
+Example response:
+{
+  "userId": 1,
+  "id": 1,
+  "title": "Sample post",
+  "body": "Sample content"
+}
+
+
+
+
+
 
 
 
