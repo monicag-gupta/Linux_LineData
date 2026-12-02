@@ -149,6 +149,9 @@ Check connectivity using ping
 
 
 
+Check network path using traceroute
+traceroute example.com
+
 
 
 
