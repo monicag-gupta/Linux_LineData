@@ -39,3 +39,13 @@ This file contains specific instructions for the logout procedure.
 alias listing='ls –l'
 listing
 (output is of ls-l)
+
+
+
+Vi hello_world.sh
+
+touch hello_world.sh
+
+
+
+
