@@ -157,6 +157,33 @@ After connecting to the server:
 
 
 
+Case Study 2: Application deployment fails because port 8080 is occupied
+Scenario: A Spring Boot application fails to start.
+Error:
+Web server failed to start.
+Port 8080 was already in use.
+Investigate:
+  sudo ss -ltnp 'sport = :8080'
+  sudo lsof -iTCP:8080 -sTCP:LISTEN
+Sample output:
+  java 2350 app TCP *:8080 (LISTEN)
+Check the process:
+  ps -fp 2350
+Possible solutions include stopping the existing application through its service manager, if authorized, or configuring the new application to use a different available port.
+For Spring Boot, for example:
+  java -jar application.jar --server.port=8081
+Verify:
+  curl -I http://localhost:8081
+
+
+
+
+
+
+
+
+
+
 
 
 
