@@ -54,6 +54,14 @@ curl -I https://example.com
 
 
 
+Display detailed connection information
+curl -v https://example.com
+
+
+
+
+
+
 
 
 
