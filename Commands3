@@ -122,6 +122,11 @@ curl -s -o /dev/null \
 
 
 
+curl --connect-timeout 5 --max-time 15 \
+  https://example.com
+
+
+
 
 
 
