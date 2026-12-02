@@ -30,4 +30,23 @@ Only test remote systems that you own or are authorized to troubleshoot.
 
 
 
+For Ubuntu systems using UFW (Uncomplicated Firewall):
+  sudo ufw status verbose
+For RHEL-based systems using firewall:
+  sudo firewall-cmd --list-all
+Allow HTTP traffic using UFW, if required and authorized:
+  sudo ufw allow 80/tcp
+For firewall:
+  sudo firewall-cmd --permanent --add-service=http
+  sudo firewall-cmd --reload
+Cloud environments may also require checking security groups, network ACLs and cloud firewall rules.
+
+
+
+
+
+
+
+
+
 
