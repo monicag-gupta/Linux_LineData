@@ -1,1 +1,14 @@
 echo  $SHELL  
+/bin/bash
+
+
+chsh
+password:
+old shell: /bin/bash
+new Shell: /bin/dash
+
+
+
+
+
+
