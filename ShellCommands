@@ -33,3 +33,9 @@ In this user's .bashrc a couple of aliases are defined and variables for speci
 This file contains specific instructions for the logout procedure.
 
 
+
+
+
+$alias listing=‘ls –l’
+$listing
+(output is of ls-l)
