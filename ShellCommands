@@ -64,12 +64,7 @@ chmod +x hello_world.sh
 sh -c 'if test 4 -eq 5; then echo "ok"; fi' 
 sh -c 'if test 5 -eq 5;then echo "ok";fi'
 ok
-if test 5 -eq 5;then echo "ok";fi
-ok
-if test 5 -eq 7;then echo "ok";fi
-if test 5 -gt 7;then echo "ok";fi
-if test 5 -lt 7;then echo "ok";fi
-ok
+
 
 
 
