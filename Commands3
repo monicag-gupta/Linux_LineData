@@ -129,9 +129,20 @@ curl --connect-timeout 5 --max-time 15 \
 
 
 Check IP address
-ip addr show
+  ip addr show
 Shorter output:
-ip -br addr
+  ip -br addr
+
+Check network interface status
+  ip link show
+
+Check routing information
+  ip route
+
+
+Check which route will be used to reach a specific IP address:
+ip route get 8.8.8.8
+
 
 
 
