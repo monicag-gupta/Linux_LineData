@@ -153,6 +153,18 @@ Check network path using traceroute
 traceroute example.com
 
 
+Monitor connectivity using MTR
+mtr -rw -c 10 example.com
+
+
+
+
+Check local network neighbors
+ip neigh
+
+
+
+
 
 
 
