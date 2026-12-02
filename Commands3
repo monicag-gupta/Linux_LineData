@@ -109,6 +109,11 @@ curl https://httpbin.org/bearer \
 
 
 
+curl -s -o /dev/null \
+  -w "%{http_code}\n" \
+  https://example.com
+
+
 
 
 
