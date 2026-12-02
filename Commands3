@@ -128,6 +128,16 @@ curl --connect-timeout 5 --max-time 15 \
 
 
 
+Check IP address
+ip addr show
+Shorter output:
+ip -br addr
+
+
+
+
+
+
 
 
 
