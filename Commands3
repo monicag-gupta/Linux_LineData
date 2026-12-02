@@ -46,6 +46,11 @@ Cloud environments may also require checking security groups, network ACLs and c
 
 
 
+curl https://example.com
+
+
+
+
 
 
 
