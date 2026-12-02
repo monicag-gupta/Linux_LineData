@@ -12,3 +12,24 @@ new Shell: /bin/dash
 
 
 
+Shell initialization files
+/etc/profile
+When invoked interactively with the --login option or when invoked as sh, Bash reads the /etc/profile instructions. 
+These usually set the shell variables PATH, USER, MAIL, HOSTNAME and HISTSIZE.
+Holds shell environment and program startup settings.
+/etc/bashrc
+/etc/bashrc contains system-wide definitions for shell functions and aliases. 
+The /etc/bashrc file might be referred to in /etc/profile or in individual user shell initialization files.
+~/.bash_profile
+This is the preferred configuration file for configuring user environments individually. 
+In this file, users can add extra configuration options or change default settings.
+~/.bash_login
+This file contains specific settings that are normally only executed when you log in to the system.
+~/.profile
+In the absence of ~/.bash_profile and ~/.bash_login, ~/.profile is read.
+~/.bashrc
+In this user's .bashrc a couple of aliases are defined and variables for specific programs are set after the system-wide /etc/bashrc is read.
+~/.bash_logout
+This file contains specific instructions for the logout procedure.
+
+
