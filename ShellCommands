@@ -47,5 +47,11 @@ Vi hello_world.sh
 touch hello_world.sh
 
 
+#!/bin/bash 
+# My first script 
+echo "Hello World!"
+
+
+
 
 
