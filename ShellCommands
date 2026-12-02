@@ -53,5 +53,11 @@ echo "Hello World!"
 
 
 
+sh ./hello_world.sh 
+Hello World!
+chmod +x hello_world.sh 
+./hello_world.sh 
+
+
 
 
