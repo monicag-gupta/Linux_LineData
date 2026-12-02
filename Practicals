@@ -178,6 +178,29 @@ Verify:
 
 
 
+Case Study 3: API returns 502 Bad Gateway
+Scenario: Nginx is running, but the backend application is unavailable.
+curl -I http://localhost
+Output:
+HTTP/1.1 502 Bad Gateway
+Architecture:
+
+
+Check the backend directly:
+  curl -v http://127.0.0.1:8080
+  ss -ltnp 'sport = :8080'
+  systemctl status myapp
+  journalctl -u myapp -n 50
+If the backend service is stopped, identify the reason for the failure before restoring it.
+
+
+
+
+
+
+
+
+
 
 
 
