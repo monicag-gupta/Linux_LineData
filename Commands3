@@ -220,6 +220,19 @@ Sample output:
 
 
 
+Execute commands remotely
+Check remote server uptime:
+  ssh ubuntu@192.168.1.20 "uptime"
+Check remote disk utilization:
+  ssh ubuntu@192.168.1.20 "df -h"
+Check remote memory and running services:
+  ssh ubuntu@192.168.1.20 \
+    "free -h; systemctl --failed"
+This is particularly useful for remote health checks and automation.
+
+
+
+
 
 
 
