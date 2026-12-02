@@ -109,4 +109,25 @@ System could not resolve the hostname
 
 
 
+Practical hands-on exercise: Start your own web server
+
+Start a Python web server bound to your local machine:
+  mkdir -p ~/network-lab
+  cd ~/network-lab
+  echo "Welcome to Linux Networking" > index.html
+  python3 -m http.server 8080 --bind 127.0.0.1
+Open another terminal and execute:
+  ss -ltnp 'sport = :8080'
+  nc -zv 127.0.0.1 8080
+  curl http://127.0.0.1:8080
+Expected output:
+  Welcome to Linux Networking
+  Stop the server using Ctrl+C in the original terminal and repeat the commands.
+This exercise demonstrates the relationship between a process, a listening port and an application request.
+
+
+
+
+
+
 
