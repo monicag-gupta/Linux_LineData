@@ -80,5 +80,21 @@ fi
 
 Add two input numbers
 
+#!/bin/sh
+echo "Enter x:"
+read x
+echo "Enter y:"
+read y
+z=`expr $x + $y`
+echo "Summation of $x + $y = $z"
+
+
+
+WAP in Bash to check how many users are logged in
+if only 1 user is logged in; return: "You are ALONE"
+else; return: "You have $n friends logged in to the System"
+$n represents the number of other users logged in 
+
+
 
 
