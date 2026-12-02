@@ -5,3 +5,11 @@ Check a specific port
 sudo ss -ltnp 'sport = :631'
 
 
+Check established network connections
+ss -tn state established
+
+
+
+
+
+
