@@ -116,6 +116,18 @@ curl -s -o /dev/null \
 
 
 
+curl -s -o /dev/null \
+  -w "DNS: %{time_namelookup}\nTCP: %{time_connect}\nTLS: %{time_appconnect}\nTTFB: %{time_starttransfer}\nTotal: %{time_total}\n" \
+  https://example.com
+
+
+
+
+
+
+
+
+
 
 
 
