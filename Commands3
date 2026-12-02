@@ -164,6 +164,27 @@ ip neigh
 
 
 
+Step 1 — Check local IP address
+ip -br addr
+Step 2 — Check interface status
+ip link show
+Step 3 — Check default gateway
+ip route
+Step 4 — Test gateway connectivity
+ping -c 4 192.168.1.1
+Step 5 — Test external IP connectivity
+ping -c 4 8.8.8.8
+Step 6 — Check DNS resolution
+dig example.com
+Step 7 — Check destination port
+nc -zv example.com 443
+Step 8 — Check application response
+curl -v https://example.com
+
+
+
+
+
 
 
 
