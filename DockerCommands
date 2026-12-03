@@ -384,6 +384,27 @@ Build the Docker image
 
 
 
+Verify the Docker image
+  sudo docker images
+Illustrative output:
+
+
+
+
+Create and run the Docker container:
+
+sudo docker run -d \
+--name fastapi-container \
+-p 127.0.0.1:8000:8000 \
+-e APP_ENV=production \
+--restart unless-stopped \
+--memory=256m \
+--cpus=0.5 \
+fastapi-app:v1
+
+
+
+
 
 
 
