@@ -365,6 +365,29 @@ CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
 
 
 
+Create the .dockerignore file
+  nano .dockerignore
+Add:
+__pycache__/
+*.pyc
+.git/
+.venv/
+venv/
+.env
+*.log
+This prevents unnecessary files and potentially sensitive local configuration from being included in the Docker build context.
+Verify all files:
+  ls -la
+Build the Docker image
+  sudo docker build -t fastapi-app:v1 .
+
+
+
+
+
+
+
+
 
 
 
