@@ -184,6 +184,20 @@ Check existing containers:
 The Python installation on the host is optional for this exercise because the Docker image will contain its own Python runtime.
 
 
+Create the project directory
+  mkdir -p ~/fastapi-docker
+  cd ~/fastapi-docker
+Check your working directory:
+  pwd
+Create the required files:
+  touch main.py requirements.txt Dockerfile .dockerignore
+The final project structure will be:
+  fastapi-docker/
+  main.py
+  requirements.txt
+  Dockerfile
+  .dockerignore
+
 
 
 
