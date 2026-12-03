@@ -169,6 +169,20 @@ curl http://localhost:8081
 
 
 
+Docker with Python FastAPI – Complete Hands-on Practical
+
+
+Verify prerequisites
+Check the Docker installation:
+  sudo docker --version
+Check the Docker service:
+  sudo systemctl status docker
+Check Python:
+  python3 --version
+Check existing containers:
+  sudo docker ps -a
+The Python installation on the host is optional for this exercise because the Docker image will contain its own Python runtime.
+
 
 
 
