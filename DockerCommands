@@ -1,0 +1,17 @@
+Install Docker on Ubuntu
+
+First check whether Docker is already installed:
+  docker --version
+For a fresh Ubuntu classroom VM, you can install the Ubuntu-packaged version of Docker:
+  sudo apt update
+  sudo apt install docker.io -y
+Start and enable Docker:
+  sudo systemctl enable --now docker
+Check service status:
+  sudo systemctl status docker --no-pager
+Verify the installation:
+  sudo docker run hello-world
+Expected output:
+  Hello from Docker!
+This message shows that your installation appears to be working correctly.
+
