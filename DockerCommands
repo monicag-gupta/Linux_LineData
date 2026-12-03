@@ -34,3 +34,18 @@ Run the container:
 
 
 
+Check whether the container is running:
+  sudo docker ps
+Sample output:
+CONTAINER ID  IMAGE  STATUS      PORTS                    NAMES
+a12b34c56d    nginx  Up 2 mins   127.0.0.1:8080->80/tcp   web
+Test the application:
+  curl http://127.0.0.1:8080
+You can also open the following address in your Ubuntu VM browser:
+  http://localhost:8080
+
+
+
+
+
+
