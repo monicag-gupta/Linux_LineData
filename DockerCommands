@@ -47,5 +47,18 @@ You can also open the following address in your Ubuntu VM browser:
 
 
 
+Access a running container
+  sudo docker exec -it web sh
+Execute commands inside the container:
+  pwd
+  ls
+  cat /etc/os-release
+  ls /usr/share/nginx/html
+Exit the container shell:
+  exit
+Exiting the shell created using docker exec does not stop the original Nginx container.
+
+
+
 
 
