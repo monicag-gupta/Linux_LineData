@@ -432,6 +432,18 @@ esac
 
 
 
+# Successful command
+#!/bin/sh
+ls /home
+echo "Exit status for ls /home: $?"
+
+# Unsuccessful command
+cat missing.txt
+echo "Exit status for cat missing.txt: $?"
+
+
+
+
 
 
 
