@@ -126,6 +126,28 @@ Add:
 
 
 
+Step 2: Create a Dockerfile
+  nano Dockerfile
+Add:
+  FROM nginx:alpine
+
+  COPY index.html /usr/share/nginx/html/index.html
+
+  EXPOSE 80
+Step 3: Build the image
+  sudo docker build -t training-web:v1 .
+The dot (.) represents the current directory as the build context.
+Verify:
+  sudo docker images
+Step 4: Run the image
+  sudo docker run -d --name training-web \
+  -p 127.0.0.1:8081:80 training-web:v1
+
+
+
+
+
+
 
 
 
