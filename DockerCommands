@@ -201,6 +201,113 @@ The final project structure will be:
 
 
 
+Open the Python file:
+nano main.py
+Paste the following code. We will develop a simple Employee Management REST API supporting CRUD operations.
+
+
+from fastapi import FastAPI, HTTPException
+from pydantic import BaseModel
+import os
+
+app = FastAPI(
+    title="Employee Management API",
+    version="1.0"
+)
+
+class Employee(BaseModel):
+    name: str
+    department: str
+    salary: float
+
+employees = {
+    1: {
+        "name": "Monica",
+        "department": "IT",
+        "salary": 50000
+    },
+    2: {
+        "name": "John",
+        "department": "HR",
+        "salary": 45000
+    }
+}
+
+@app.get("/")
+def home():
+    return {
+        "message": "Welcome to Docker FastAPI Application",
+        "environment": os.getenv("APP_ENV", "development")
+    }
+
+@app.get("/health")
+def health_check():
+    return {"status": "healthy"}
+
+@app.get("/employees")
+def get_employees():
+    return employees
+
+@app.get("/employees/{employee_id}")
+def get_employee(employee_id: int):
+    if employee_id not in employees:
+        raise HTTPException(
+            status_code=404,
+            detail="Employee not found"
+        )
+    return employees[employee_id]
+
+@app.post("/employees/{employee_id}", status_code=201)
+def add_employee(employee_id: int, employee: Employee):
+    if employee_id in employees:
+        raise HTTPException(
+            status_code=409,
+            detail="Employee already exists"
+        )
+
+    employees[employee_id] = employee.model_dump()
+
+    return {
+        "message": "Employee added successfully",
+        "employee": employees[employee_id]
+    }
+
+@app.put("/employees/{employee_id}")
+def update_employee(employee_id: int, employee: Employee):
+    if employee_id not in employees:
+        raise HTTPException(
+            status_code=404,
+            detail="Employee not found"
+        )
+
+    employees[employee_id] = employee.model_dump()
+
+    return {
+        "message": "Employee updated successfully"
+    }
+
+@app.delete("/employees/{employee_id}")
+def delete_employee(employee_id: int):
+    if employee_id not in employees:
+        raise HTTPException(
+            status_code=404,
+            detail="Employee not found"
+        )
+
+    del employees[employee_id]
+
+    return {
+        "message": "Employee deleted successfully"
+    }
+
+
+
+
+
+
+
+
+
 
 
 
