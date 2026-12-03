@@ -107,6 +107,38 @@ Script proper Greetings according to Morning, Noon, Evening or Night, checking D
 
 
 
+Sort the given five integer numbers in ascending order (using array)
+Calculating average of given integer numbers on command line arguments
+Calculating factorial of a given integer number
+
+
+Writing a script to copy files using a 'for' loop
+  The folder name to be given in another file named destinationdir.txt.
+  The script should copy all files from the current directory to the directory as mentioned in destinationdir.txt
+  Each copy should append the current date and time to each of the file name
+  Example aa.txt becomes aa.txt_2017090294734 inside the copied directory.
+
+
+
+Read a numerical value in a variable n. Henceforth, generate n random numbers and print them.
+Generate 5 random numbers between first and second parameters
+
+
+
+Write a Menu driven Shell Script to make a menu driven calculator in Linux.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 sample file: employee.txt:
@@ -129,6 +161,10 @@ Extract the first three characters
   cut -c 1-3 employee.txt
 Extract usernames from Linux
   cut -d ':' -f 1 /etc/passwd
+
+
+
+
 
 
 
