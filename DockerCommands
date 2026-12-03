@@ -318,9 +318,47 @@ Save and exit.
 
 
 Create the Dockerfile
-nano Dockerfile
+  nano Dockerfile
 Add the following instructions in the slide next.
 Save and exit.
+
+
+
+# Base Python image
+FROM python:3.12-slim
+
+# Set working directory
+WORKDIR /app
+
+# Configure Python environment
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+
+# Copy dependencies
+COPY requirements.txt .
+
+# Install Python dependencies
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy application source code
+COPY main.py .
+
+# Create a non-root user
+RUN useradd --create-home appuser
+
+# Switch to non-root user
+USER appuser
+
+# Document application port
+EXPOSE 8000
+
+# Configure health check
+HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
+    CMD python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"
+
+# Start FastAPI application
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
+
 
 
 
