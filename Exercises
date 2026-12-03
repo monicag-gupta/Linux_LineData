@@ -98,3 +98,40 @@ $n represents the number of other users logged in
 
 
 
+
+
+Find the Summation of two integers taken as command line parameters
+Read a positive integer and Script to reverse it.
+Check the cut command from its man page.
+Script proper Greetings according to Morning, Noon, Evening or Night, checking Date from the System.
+
+
+
+
+
+sample file: employee.txt:
+
+101,Monica,IT,50000
+102,John,HR,45000
+103,David,Finance,60000
+104,Peter,IT,55000
+EOF
+
+
+
+Employees extracted
+
+Extract employee names
+  cut -d ',' -f 2 employee.txt
+Extract employee names and departments
+  cut -d ',' -f 2,3 employee.txt
+Extract the first three characters
+  cut -c 1-3 employee.txt
+Extract usernames from Linux
+  cut -d ':' -f 1 /etc/passwd
+
+
+
+
+
+
