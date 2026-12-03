@@ -147,6 +147,32 @@ Step 4: Run the image
 
 
 
+Step 5: Validate the application
+curl http://localhost:8081
+Expected output includes:
+<h1>Welcome to Docker Training</h1>
+<p>My first containerized application.</p>
+Docker image build and deployment workflow
+Application source code
+index.html
+Dockerfile
+Base image and build instructions
+Docker build
+docker build -t training-web:v1 .
+Docker image
+training-web:v1
+Docker run
+Create and start a container
+Application validation
+curl http://localhost:8081
+
+
+
+
+
+
+
+
 
 
 
