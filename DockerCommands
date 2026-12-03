@@ -102,6 +102,33 @@ LABEL version="1.0"
 
 
 
+Example 1 STEPS:
+
+Build your first Docker image
+Step 1: Create a project
+  mkdir -p ~/docker-training
+  cd ~/docker-training
+Create an HTML page:
+  nano index.html
+Add:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Docker Training</title>
+</head>
+<body>
+    <h1>Welcome to Docker Training</h1>
+    <p>My first containerized application.</p>
+</body>
+</html>
+
+
+
+
+
+
+
+
 
 
 
