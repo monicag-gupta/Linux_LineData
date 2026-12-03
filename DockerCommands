@@ -15,3 +15,22 @@ Expected output:
   Hello from Docker!
 This message shows that your installation appears to be working correctly.
 
+
+
+
+
+
+
+
+Download and run a Docker image
+Download the Nginx web server image:
+sudo docker pull nginx
+List images:
+sudo docker images
+Run the container:
+sudo docker run -d --name web \
+-p 127.0.0.1:8080:80 nginx
+
+
+
+
