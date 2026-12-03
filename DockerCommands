@@ -305,6 +305,17 @@ def delete_employee(employee_id: int):
 
 
 
+This file defines the Python dependencies required by the application.
+nano requirements.txt
+Add:
+  fastapi==0.115.12
+  uvicorn==0.34.2
+  pydantic==2.11.4
+Save and exit.
+
+
+
+
 
 
 
