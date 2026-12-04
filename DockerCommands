@@ -472,6 +472,26 @@ EXPOSE 80
 
 
 
+Build and run:
+sudo docker build -t health-app:v1 .
+
+sudo docker run -d --name health-app \
+-p 127.0.0.1:8080:80 health-app:v1
+Check container health:
+sudo docker ps
+Sample output:
+NAMES        STATUS
+health-app   Up 30 seconds (healthy)
+Check only the health status:
+sudo docker inspect \
+--format='{{.State.Health.Status}}' health-app
+Output:
+healthy
+
+
+
+
+
 
 
 
