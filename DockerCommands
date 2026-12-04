@@ -407,6 +407,28 @@ fastapi-app:v1
 
 
 
+Removing docker container
+List all docker containers:
+  sudo docker ps –a
+List all docker container’s names:
+  sudo docker ps -a --format "{{.Names}}"
+Stop a container
+  sudo docker stop <<name_of_container>>
+Remove a container 
+  sudo docker rm <<name_of_container>>
+You can stop and remove a container in a single command:
+  sudo docker rm -f web
+Remove all stopped containers
+  sudo docker container <<name_of_container>>
+Skip the confirmation prompt:
+  sudo docker container <<name_of_container>> -f
+Remove all containers (running and stopped)
+  sudo docker rm -f $(docker ps -aq)
+
+
+
+
+
 
 
 
