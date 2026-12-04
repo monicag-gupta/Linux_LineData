@@ -544,6 +544,46 @@ Execute:
 
 
 
+Example: Automated pre-check script
+Filename: precheck.sh
+
+#!/bin/bash
+if ! sudo docker info > /dev/null 2>&1
+then
+    echo "FAILURE: Docker is unavailable"
+    exit 1
+fi
+if [ ! -f Dockerfile ]
+then
+    echo "FAILURE: Dockerfile not found"
+    exit 1
+fi
+disk=$(df -P / | awk 'NR==2 {
+    gsub(/%/,"",$5)
+    print $5
+}')
+if [[ ! "$disk" =~ ^[0-9]+$ ]]
+then
+    echo "FAILURE: Cannot determine disk usage"
+    exit 1
+fi
+if [ "$disk" -ge 90 ]
+then
+    echo "FAILURE: Insufficient disk space"
+    exit 1
+fi
+echo "SUCCESS: Deployment pre-checks passed"
+exit 0
+
+
+
+
+
+
+
+
+
+
 
 
 
