@@ -503,6 +503,47 @@ nginx:alpine
 
 
 
+Monitor resource utilization
+sudo docker stats
+Sample output:
+NAME          CPU %   MEM USAGE / LIMIT   MEM %
+limited-app   2.5%    80MiB / 256MiB      31.25%
+Update resource limits on an existing container:
+sudo docker update \
+--cpus=0.5 --memory=512m limited-app
+Check whether a container was terminated due to memory exhaustion
+sudo docker inspect \
+--format='{{.State.OOMKilled}}' limited-app
+
+
+
+
+Container configuration allows the same application image to operate in different environments without rebuilding the application.
+Example: Environment variables
+sudo docker run --rm \
+-e APP_NAME=CustomerPortal \
+-e APP_ENV=production \
+-e APP_PORT=8080 \
+alpine env
+
+
+Example: Environment file
+Create app.env:
+  APP_NAME=CustomerPortal
+  APP_ENV=production
+  APP_PORT=8080
+  DB_HOST=database
+  DB_PORT=3306
+  LOG_LEVEL=INFO
+Execute:
+  sudo docker run --rm \
+  --env-file app.env alpine env
+
+
+
+
+
+
 
 
 
