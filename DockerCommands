@@ -492,6 +492,16 @@ healthy
 
 
 
+Example: Limit CPU and memory
+sudo docker run -d --name limited-app \
+--cpus=1.0 \
+--memory=256m \
+--pids-limit=100 \
+-p 127.0.0.1:8081:80 \
+nginx:alpine
+
+
+
 
 
 
