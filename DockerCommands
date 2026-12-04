@@ -587,6 +587,41 @@ exit 0
 
 
 
+Create a Kubernetes deployment
+
+docker --version
+kubectl version –client
+sudo apt update
+sudo apt install curl -y
+cd ~
+curl -fLO https://github.com/kubernetes/minikube/releases/latest/download/minikube-linux-amd64
+ls -lh minikube-linux-amd64
+sudo install minikube-linux-amd64 /usr/local/bin/minikube
+which minikube
+minikube version
+curl -fLO https://storage.googleapis.com/minikube/releases/latest/minikube_latest_amd64.deb
+sudo dpkg -i minikube_latest_amd64.deb
+sudo systemctl enable --now docker
+sudo usermod -aG docker "$USER"
+newgrp docker
+docker ps
+nproc
+free –h
+df –h
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
