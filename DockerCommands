@@ -419,11 +419,32 @@ Remove a container
 You can stop and remove a container in a single command:
   sudo docker rm -f web
 Remove all stopped containers
-  sudo docker container <<name_of_container>>
+  sudo docker container
 Skip the confirmation prompt:
   sudo docker container <<name_of_container>> -f
 Remove all containers (running and stopped)
   sudo docker rm -f $(docker ps -aq)
+
+
+
+
+List all docker images:
+  sudo docker images
+List all images, including intermediate images
+  sudo docker image ls -a
+List all docker images’ names:
+  sudo docker images --format "{{.Repository}}"
+Remove an image
+  sudo docker rmi <<name_of_image>> 
+Remove an image by force
+  sudo docker rmi –f <<name_of_image>> 
+Remove all images not associated with containers
+  sudo docker image <<name_of_image>> -a
+Delete a specific image version using its tag:
+  sudo docker rmi <<name_of_image>>:<<tag_name>>
+Delete all Docker images
+  sudo docker rmi -f $(docker images -q)
+
 
 
 
