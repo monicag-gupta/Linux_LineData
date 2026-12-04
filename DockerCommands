@@ -609,6 +609,31 @@ nproc
 free –h
 df –h
 
+Start Minikube: Do not execute this command with sudo.
+minikube start --driver=docker --cpus=2 --memory=3072
+Verify Kubernetes cluster
+minikube status
+Switched to context "minikube".
+kubectl config use-context minikube
+kubectl get nodes
+Deploy Nginx
+kubectl create deployment web-app --image=nginx:alpine
+kubectl get deployments
+kubectl get pods
+Access the application
+kubectl expose deployment web-app --port=80 --type=ClusterIP
+kubectl port-forward service/web-app 9090:80
+Open another terminal:
+curl http://localhost:9090
+Alternatively, open Firefox inside Ubuntu and enter:
+http://localhost:9090
+Expected browser output
+http://localhost:9090
+
+
+
+
+
 
 
 
